@@ -1,24 +1,8 @@
-<div align="center">
-
-# Sachin Kumar
-
-### Java Full Stack Developer | Backend Development | React | Spring Boot
-
-[![GitHub](https://img.shields.io/badge/GitHub-Sachin4717-181717?style=for-the-badge&logo=github)]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)]
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)]
-
-</div>
-
----
-
 ## About Me
 
 I am Java Full Stack Developer with 1.5 years of professional experience at Kreativan Technologies. I work on developing web applications, backend services, REST APIs, and database-driven solutions.
 
 My experience includes working with Java, Spring Boot, React, Python, Django, and modern web technologies. I enjoy solving programming problems, learning new tools, and building applications that address practical requirements.
-
-I have also trained 2,000+ students through technical sessions and workshops at various colleges.
 
 - Focus: Java Full Stack Development and Backend Engineering
 - Currently strengthening: Data Structures and Algorithms
@@ -64,13 +48,12 @@ I have also trained 2,000+ students through technical sessions and workshops at 
 |---|---|---|
 | [Visitor Gate Pass System](https://github.com/Sachin4717/Visitor-Gate-Pass-System-SAIL) | Visitor registration and gate-pass management system developed during the SAIL internship. | Django, Python, Bootstrap, Angular |
 | [Exam Seating Genie](https://github.com/Sachin4717/Exam-sitting-Genie) | Exam seating allocation solution with support for special seating requirements. | Python, Flask |
-| [Video Session Manager](https://github.com/Sachin4717/Video-Session-Manager) | Java-based application for managing video sessions. | Java, Spring Boot |
 | [Peer-View](https://github.com/Sachin4717/Peer-View) | Peer-to-peer screen-sharing application with real-time communication. | React, Java, Spring Boot, WebRTC |
+| [MCM D.A.V. College Website](https://github.com/Naman2003-gupta/MCM-Kangra) | React-based college website featuring courses, college information, activities, gallery, admissions enquiries, and academic resources. | React, Vite, JavaScript, CSS |
 
 ## Achievements
 
 - Winner, Uttarakhand SportsTech Hackathon conducted by IIT Roorkee / TIDES with Team AlgoMinds.
 - NPTEL Java Programming certification with 82% (Silver).
 - Academic Excellence Award in two BCA semesters.
-- Trained 2,000+ students through technical sessions and workshops.
 
