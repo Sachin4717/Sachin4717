@@ -46,10 +46,11 @@ My experience includes working with Java, Spring Boot, React, Python, Django, an
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Visitor Gate Pass System](https://github.com/Sachin4717/Visitor-Gate-Pass-System-SAIL) | Visitor registration and gate-pass management system developed during the SAIL internship. | Django, Python, Bootstrap, Angular |
-| [Exam Seating Genie](https://github.com/Sachin4717/Exam-sitting-Genie) | Exam seating allocation solution with support for special seating requirements. | Python, Flask |
+| [AiForgeStudios](https://github.com/Sachin4717/AiForgeStudios) | AI-powered technology ecosystem integrating game development, blockchain gaming, and digital asset protection. | TypeScript, CSS, PostgreSQL |
 | [Peer-View](https://github.com/Sachin4717/Peer-View) | Peer-to-peer screen-sharing application with real-time communication. | React, Java, Spring Boot, WebRTC |
-| [MCM D.A.V. College Website](https://github.com/Naman2003-gupta/MCM-Kangra) | React-based college website featuring courses, college information, activities, gallery, admissions enquiries, and academic resources. | React, Vite, JavaScript, CSS |
+| [Visitor Gate Pass System](https://github.com/Sachin4717/Visitor-Gate-Pass-System-SAIL) | Visitor registration and gate-pass management system developed during the SAIL internship. | Django, Python, Bootstrap, Angular |
+| [Exam Seating Genie](https://github.com/Sachin4717/Exam-sitting-Genie) | Exam seating allocation solution with support for special seating requirements. | Python, Flask, MongoDB |
+
 
 ## Achievements
 
